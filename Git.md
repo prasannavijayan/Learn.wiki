@@ -3,7 +3,7 @@ Git is a version control system for tracking changes in computer files and coord
 
 ---------
 #### Issue(s)
-- [Issue1](https://github.com/gdgmadurai/gdgmadurai.github.io/issues/3)
+- [Issue1](https://github.com/prasannavijayan/Learn/issues/1)
 
 #### Assigned People
 - prasannavijayan(prasannavijayan446@gmail.com)
