@@ -9,7 +9,6 @@ With Cascading Style Sheets (CSS) and JavaScript it forms a triad of cornerstone
 
 ## Assigned People
 
-* prasannavijayan(prasannavijayan446@gmail.com)
 * Seshan(seshankb@gmail.com)
 
 ### Links
@@ -20,7 +19,7 @@ With Cascading Style Sheets (CSS) and JavaScript it forms a triad of cornerstone
 
 * [sublime text editor](https://download.sublimetext.com/Sublime%20Text%20Build%203143%20Setup.exe) -For windows 
 
-* [Atom ](https://atom.io/) - best recommended for Mac and Linux.
+* [Atom](https://atom.io/) - best recommended for Mac and Linux.
 
 * Learn and practice - [Freecodecamp](https://www.freecodecamp.org)
 
