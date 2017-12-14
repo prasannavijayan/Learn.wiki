@@ -1,5 +1,6 @@
 ### GIT  
 Git is a version control system for tracking changes in computer files and coordinating work on those files among multiple people.
+
 --------- 
 #### Links
 - [Install GIT](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04) - recommended for linux
